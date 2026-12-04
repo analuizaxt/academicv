@@ -9,7 +9,7 @@
      ------------------------------------------------------------------ */
   var LINKS = {
     difase: "https://analuizaxt.github.io/difase/#/",
-    aperiodic: "https://aperiodicbrain.figma.site/#/"
+    aperiodic: "https://aperiodicbrain.com"
   };
   document.querySelectorAll("[data-link]").forEach(function (a) {
     var url = LINKS[a.getAttribute("data-link")];
